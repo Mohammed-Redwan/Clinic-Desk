@@ -1,0 +1,5 @@
+/* Local AdminLTE compatibility shim for offline project demos. */
+.content-wrapper,.content{min-height:1px}
+.card{position:relative}
+.small-box,.info-box{display:block}
+.badge{white-space:nowrap}
